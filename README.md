@@ -14,7 +14,7 @@ Python 3.10 или новее.
 
 ## Установка
 ```
-git clone https://github.com/Saltanat14/NEXUS.git
+git clone https://github.com/Saltanat14/nexus.git
 cd nexus
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
