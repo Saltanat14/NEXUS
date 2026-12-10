@@ -53,11 +53,6 @@ period = st.sidebar.selectbox("Период графика, дней", [7, 14, 3
 if st.sidebar.button("Обновить данные"):
     st.cache_data.clear()
 
-st.sidebar.title("NEXUS")
-period = st.sidebar.selectbox("Период графика, дней", [7, 14, 30], index=1)
-if st.sidebar.button("Обновить данные"):
-    st.cache_data.clear()
-
 st.sidebar.markdown("---")
 st.sidebar.subheader("Проверить новость")
 manual_title = st.sidebar.text_input("Заголовок")
@@ -73,7 +68,6 @@ if st.sidebar.button("Оценить") and manual_title:
     for line in s["explanation"]:
         st.sidebar.write("• " + line)
 
-events = load_events()
 events = load_events()
 now = datetime.now()
 result = compute_index(events, now)
